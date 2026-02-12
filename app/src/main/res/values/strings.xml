@@ -10,4 +10,16 @@
     <string name="settings_button">Настройки</string>
     <string name="favourite_icon">Favourite Icon</string>
     <string name="settings_icon">Settings Icon</string>
+    <string name="back_icon">Back Icon</string>
+    <string name="search_title">Поиск</string>
+    <string name="search_label">Поиск</string>
+    <string name="search_placeholder">Поиск</string>
+    <string name="clear_icon">Clear Icon</string>
+    <string name="settings_title">Настройки</string>
+    <string name="dark_theme_option">Темная тема</string>
+    <string name="share_icon">Share Icon</string>
+    <string name="share_option">Поделиться приложением</string>
+    <string name="contact_support_option">Написать в поддержку</string>
+    <string name="support_icon">Support Icon</string>
+    <string name="agreement_option">Пользовательское соглашение</string>
 </resources>
