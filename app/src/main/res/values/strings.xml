@@ -22,4 +22,8 @@
     <string name="contact_support_option">Написать в поддержку</string>
     <string name="support_icon">Support Icon</string>
     <string name="agreement_option">Пользовательское соглашение</string>
+    <string name="sample_message_intent">sample message</string>
+    <string name="student_email">shcherbanev@gmail.com</string>
+    <string name="playlist_maker_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="playermaker_extra_text">Спасибо разработчикам и разработчицам за крутое приложение!</string>
 </resources>

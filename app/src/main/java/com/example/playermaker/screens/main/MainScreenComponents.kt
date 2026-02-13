@@ -24,7 +24,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat.startActivity
 import com.example.playermaker.R
-import com.example.playermaker.screens.search.SearchActivity
 
 
 @Composable

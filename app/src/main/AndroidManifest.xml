@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PlayerMaker" >
         <activity
-            android:name=".screens.main.MainActivity"
+            android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.PlayerMaker" >
@@ -22,10 +22,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name="com.example.playermaker.screens.search.SearchActivity" />
-        <activity android:name="com.example.playermaker.screens.settings.SettingsActivity" />
-        <activity android:name="com.example.playermaker.screens.playlists.PlaylistsActivity" />
-        <activity android:name="com.example.playermaker.screens.favourite.FavouriteActivity" />
     </application>
 
 </manifest>
