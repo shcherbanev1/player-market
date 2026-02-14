@@ -1,4 +1,4 @@
-package com.example.playermaker.ui.theme
+package com.example.playermaker.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

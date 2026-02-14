@@ -1,4 +1,4 @@
-package com.example.playermaker.screens.settings
+package com.example.playermaker.presentation.screens.settings
 
 import android.content.Intent
 import androidx.compose.foundation.clickable
@@ -100,7 +100,7 @@ fun SettingsContent(
                             .clickable(
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SEND).apply {
-                                        type = "text/plain"
+                                        Intent.setType = "text/plain"
                                         putExtra(
                                             Intent.EXTRA_TEXT,
                                             sampleMessage
@@ -125,7 +125,7 @@ fun SettingsContent(
                             .clickable(
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SENDTO).apply {
-                                        data = "mailto:".toUri()
+                                        Intent.setData = "mailto:".toUri()
                                         putExtra(
                                             Intent.EXTRA_EMAIL,
                                             arrayOf(email)

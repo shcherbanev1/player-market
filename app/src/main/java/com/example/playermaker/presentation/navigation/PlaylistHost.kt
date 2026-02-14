@@ -1,14 +1,12 @@
-package com.example.playermaker.navigation
+package com.example.playermaker.presentation.navigation
 
-import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
-import androidx.navigation.NavHost
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.playermaker.screens.main.MainScreen
-import com.example.playermaker.screens.search.SearchScreen
-import com.example.playermaker.screens.settings.SettingsScreen
+import com.example.playermaker.presentation.screens.main.MainScreen
+import com.example.playermaker.presentation.screens.search.SearchScreen
+import com.example.playermaker.presentation.screens.settings.SettingsScreen
 
 
 @Composable

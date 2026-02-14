@@ -1,4 +1,4 @@
-package com.example.playermaker.screens.main
+package com.example.playermaker.presentation.screens.main
 
 import android.content.Intent
 import android.graphics.fonts.Font
