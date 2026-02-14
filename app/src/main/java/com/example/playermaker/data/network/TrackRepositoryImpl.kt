@@ -2,6 +2,8 @@ package com.example.playermaker.data.network
 
 import com.example.playermaker.data.dto.TracksSearchRequest
 import com.example.playermaker.data.dto.TracksSearchResponse
+import com.example.playermaker.domain.NetworkClient
+import com.example.playermaker.domain.TracksRepository
 import kotlinx.coroutines.delay
 
 class TracksRepositoryImpl(private val networkClient: NetworkClient) : TracksRepository {
