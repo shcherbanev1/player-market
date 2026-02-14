@@ -100,7 +100,7 @@ fun SettingsContent(
                             .clickable(
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SEND).apply {
-                                        Intent.setType = "text/plain"
+                                        type = "text/plain"
                                         putExtra(
                                             Intent.EXTRA_TEXT,
                                             sampleMessage
@@ -125,7 +125,7 @@ fun SettingsContent(
                             .clickable(
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SENDTO).apply {
-                                        Intent.setData = "mailto:".toUri()
+                                        data = "mailto:".toUri()
                                         putExtra(
                                             Intent.EXTRA_EMAIL,
                                             arrayOf(email)
