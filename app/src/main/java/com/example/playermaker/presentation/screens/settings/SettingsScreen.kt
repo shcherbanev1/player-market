@@ -42,7 +42,7 @@ fun SettingsScreen(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SettingsContent(
+private fun SettingsContent(
     onNavigateBack: () -> Unit
 ) {
     var switchChecked by remember { mutableStateOf(false) }

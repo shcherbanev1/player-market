@@ -41,7 +41,7 @@ fun MainScreen(
 
 
 @Composable
-fun MainContent(
+private fun MainContent(
     modifier: Modifier = Modifier,
     onNavigateToSearch: () -> Unit,
     onNavigateToPlaylist: () -> Unit,
