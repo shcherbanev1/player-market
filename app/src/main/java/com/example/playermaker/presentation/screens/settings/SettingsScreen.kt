@@ -157,7 +157,10 @@ private fun SettingsContent(
                             .clip(CircleShape)
                             .clickable(
                                 onClick = {
-                                    val intent = Intent(Intent.ACTION_VIEW, "https://yandex.ru/legal/practicum_offer/".toUri())
+                                    val intent = Intent(
+                                        Intent.ACTION_VIEW,
+                                        context.getString(R.string.legal_offer_link).toUri()
+                                    )
                                     context.startActivity(intent)
                                 }
                             ),
