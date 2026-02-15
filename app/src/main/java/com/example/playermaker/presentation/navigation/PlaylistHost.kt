@@ -4,7 +4,9 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.playermaker.presentation.screens.favourite.FavouriteScreen
 import com.example.playermaker.presentation.screens.main.MainScreen
+import com.example.playermaker.presentation.screens.playlist.PlaylistScreen
 import com.example.playermaker.presentation.screens.search.SearchScreen
 import com.example.playermaker.presentation.screens.settings.SettingsScreen
 
@@ -45,6 +47,12 @@ fun PlaylistHost() {
                     navController.popBackStack()
                 }
             )
+        }
+        composable(Screen.FAVOURITE.route) {
+            FavouriteScreen()
+        }
+        composable(Screen.PLAYLIST.route) {
+            PlaylistScreen()
         }
     }
 }
