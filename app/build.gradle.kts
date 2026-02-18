@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.playermaker"
+    namespace = "com.example.playlistmaker"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.playermaker"
+        applicationId = "com.example.playlistmaker"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
