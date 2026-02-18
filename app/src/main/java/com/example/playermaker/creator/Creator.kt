@@ -1,11 +1,11 @@
 package com.example.playermaker.creator
 
 import com.example.playermaker.data.network.RetrofitNetworkClient
-import com.example.playermaker.data.network.TracksRepositoryImpl
-import com.example.playermaker.domain.TracksRepository
+import com.example.playermaker.data.network.TrackRepositoryImpl
+import com.example.playermaker.domain.TrackRepository
 
 object Creator {
-    fun getTracksRepository(): TracksRepository {
-        return TracksRepositoryImpl(RetrofitNetworkClient(Storage()))
+    fun getTracksRepository(): TrackRepository {
+        return TrackRepositoryImpl(RetrofitNetworkClient(Storage()))
     }
 }

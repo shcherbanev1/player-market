@@ -2,8 +2,10 @@ package com.example.playermaker.presentation.screens.settings
 
 import android.content.Intent
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
@@ -29,6 +31,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.net.toUri
 import com.example.playermaker.R
+import com.example.playermaker.presentation.MainActivity
+import com.example.playermaker.presentation.screens.main.MainScreen
 
 @Composable
 fun SettingsScreen(
@@ -59,7 +63,7 @@ private fun SettingsContent(
                     Text(
                         text = stringResource(R.string.settings_title),
                         fontSize = 22.sp,
-                        fontWeight = FontWeight.Companion.SemiBold
+                        fontWeight = FontWeight.SemiBold
                     )
                 },
                 navigationIcon = {
@@ -77,10 +81,10 @@ private fun SettingsContent(
         Column(
             modifier = Modifier
                 .padding(innerPadding)
-                .padding(8.dp)
+                .padding(8.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             Options(
-                onClick = {},
                 action = {
                     Switch(
                         checked = switchChecked,
@@ -92,11 +96,9 @@ private fun SettingsContent(
                 optionText = stringResource(R.string.dark_theme_option)
             )
             Options(
-                onClick = {},
                 action = {
                     Icon(
                         modifier = Modifier
-                            .clip(CircleShape)
                             .clickable(
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SEND).apply {
@@ -108,7 +110,8 @@ private fun SettingsContent(
                                     }
                                     context.startActivity(intent)
                                 }
-                            ),
+                            )
+                            .size(20.dp),
                         painter = painterResource(R.drawable.ic_share),
                         contentDescription = stringResource(R.string.share_icon),
                         tint = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)
@@ -117,11 +120,9 @@ private fun SettingsContent(
                 optionText = stringResource(R.string.share_option)
             )
             Options(
-                onClick = {},
                 action = {
                     Icon(
                         modifier = Modifier
-                            .clip(CircleShape)
                             .clickable(
                                 onClick = {
                                     val intent = Intent(Intent.ACTION_SENDTO).apply {
@@ -141,7 +142,8 @@ private fun SettingsContent(
                                     }
                                     context.startActivity(intent)
                                 }
-                            ),
+                            )
+                            .size(20.dp),
                         painter = painterResource(R.drawable.ic_support),
                         contentDescription = stringResource(R.string.support_icon),
                         tint = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)
@@ -150,11 +152,9 @@ private fun SettingsContent(
                 optionText = stringResource(R.string.contact_support_option)
             )
             Options(
-                onClick = {},
                 action = {
                     Icon(
                         modifier = Modifier
-                            .clip(CircleShape)
                             .clickable(
                                 onClick = {
                                     val intent = Intent(
@@ -163,7 +163,8 @@ private fun SettingsContent(
                                     )
                                     context.startActivity(intent)
                                 }
-                            ),
+                            )
+                            .size(16.dp),
                         painter = painterResource(R.drawable.ic_arrow_forward),
                         contentDescription = stringResource(R.string.arrow_icon),
                         tint = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)

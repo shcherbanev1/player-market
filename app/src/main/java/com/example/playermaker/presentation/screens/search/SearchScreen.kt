@@ -58,7 +58,7 @@ private fun SearchContent(
                     Text(
                         text = stringResource(R.string.search_title),
                         fontSize = 22.sp,
-                        fontWeight = FontWeight.Companion.SemiBold
+                        fontWeight = FontWeight.SemiBold
                     )
                 },
                 navigationIcon = {
@@ -91,7 +91,7 @@ private fun SearchContent(
             when (state) {
                 is SearchState.Initial -> {
                     Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        Text("Введите строку для поиска")
+                        Text(stringResource(R.string.search_placeholder_initial))
                     }
                 }
 
@@ -100,7 +100,6 @@ private fun SearchContent(
                         CircularProgressIndicator()
                     }
                 }
-
                 is SearchState.Success -> {
                     val tracks = (state as SearchState.Success).list
                     LazyColumn(

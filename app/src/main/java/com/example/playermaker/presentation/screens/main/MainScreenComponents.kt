@@ -43,10 +43,10 @@ fun NavigationButton(
         )
     ) {
         Row(
-            verticalAlignment = Alignment.Companion.CenterVertically
+            verticalAlignment = Alignment.CenterVertically
         ) {
             icon()
-            Spacer(modifier = Modifier.Companion.width(8.dp))
+            Spacer(modifier = Modifier.width(8.dp))
             Text(
                 text = buttonText,
                 fontSize = 22.sp,

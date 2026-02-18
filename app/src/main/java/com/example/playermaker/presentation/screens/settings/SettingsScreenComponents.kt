@@ -17,32 +17,21 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun Options(
-    onClick: () -> Unit,
     action: @Composable (() -> Unit),
     optionText: String
 ) {
-    Button(
-        modifier = Modifier.Companion
-            .padding(8.dp)
+    Row(
+        modifier = Modifier.padding(16.dp)
             .fillMaxWidth(),
-        onClick = onClick,
-        colors = ButtonDefaults.buttonColors(
-            containerColor = MaterialTheme.colorScheme.surface,
-            contentColor = MaterialTheme.colorScheme.onSurface
-        )
+        verticalAlignment = Alignment.CenterVertically
     ) {
-        Row(
-            verticalAlignment = Alignment.Companion.CenterVertically
-        ) {
-            Text(
-                text = optionText,
-                fontSize = 16.sp,
-                fontWeight = FontWeight.Normal
-            )
-        }
-
+        Text(
+            text = optionText,
+            fontSize = 16.sp,
+            fontWeight = FontWeight.Normal
+        )
         Spacer(modifier = Modifier.weight(1f))
         action()
-
     }
+
 }

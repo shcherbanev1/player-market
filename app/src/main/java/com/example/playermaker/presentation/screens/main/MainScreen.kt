@@ -49,7 +49,7 @@ private fun MainContent(
     onNavigateToSettings: () -> Unit
 ) {
     Scaffold(
-        modifier = Modifier.Companion.fillMaxSize(),
+        modifier = Modifier.fillMaxSize(),
         containerColor = MaterialTheme.colorScheme.primary
     ) { innerPadding ->
         Column(
@@ -57,19 +57,19 @@ private fun MainContent(
                 .fillMaxSize()
         ) {
             Spacer(
-                modifier = Modifier.Companion.height(
-                    WindowInsets.Companion.statusBars.asPaddingValues()
+                modifier = Modifier.height(
+                    WindowInsets.statusBars.asPaddingValues()
                         .calculateTopPadding()
                 )
             )
             Text(
-                modifier = Modifier.Companion.padding(23.dp),
+                modifier = Modifier.padding(23.dp),
                 text = stringResource(R.string.playlist_maker_title),
                 fontSize = 22.sp,
                 color = MaterialTheme.colorScheme.onPrimary,
-                fontWeight = FontWeight.Companion.SemiBold
+                fontWeight = FontWeight.SemiBold
             )
-            Spacer(modifier = Modifier.Companion.height(16.dp))
+            Spacer(modifier = Modifier.height(16.dp))
 
             Surface(
                 shape = RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp),

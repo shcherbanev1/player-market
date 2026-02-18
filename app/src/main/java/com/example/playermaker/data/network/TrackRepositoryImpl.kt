@@ -3,10 +3,10 @@ package com.example.playermaker.data.network
 import com.example.playermaker.data.dto.TracksSearchRequest
 import com.example.playermaker.data.dto.TracksSearchResponse
 import com.example.playermaker.domain.NetworkClient
-import com.example.playermaker.domain.TracksRepository
+import com.example.playermaker.domain.TrackRepository
 import kotlinx.coroutines.delay
 
-class TracksRepositoryImpl(private val networkClient: NetworkClient) : TracksRepository {
+class TrackRepositoryImpl(private val networkClient: NetworkClient) : TrackRepository {
 
     override suspend fun searchTracks(expression: String): List<Track> {
         val response = networkClient.doRequest(TracksSearchRequest(expression))
