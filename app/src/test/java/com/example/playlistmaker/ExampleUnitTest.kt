@@ -1,4 +1,4 @@
-package com.example.playermaker
+package com.example.playlistmaker
 
 import org.junit.Test
 

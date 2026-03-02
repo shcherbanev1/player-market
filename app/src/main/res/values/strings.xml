@@ -1,3 +1,31 @@
 <resources>
-    <string name="app_name">PlayerMaker</string>
+    <string name="app_name">PlaylistMaker</string>
+    <string name="playlist_maker_title">Playlist maker</string>
+    <string name="search_button">Поиск</string>
+    <string name="search_icon">Search Icon</string>
+    <string name="arrow_icon">Arrow Icon</string>
+    <string name="playlist_icon">Playlist Icon</string>
+    <string name="playlist_button">Плейлисты</string>
+    <string name="favourite_button">Избранное</string>
+    <string name="settings_button">Настройки</string>
+    <string name="favourite_icon">Favourite Icon</string>
+    <string name="settings_icon">Settings Icon</string>
+    <string name="back_icon">Back Icon</string>
+    <string name="search_title">Поиск</string>
+    <string name="search_label">Поиск</string>
+    <string name="search_placeholder">Поиск</string>
+    <string name="clear_icon">Clear Icon</string>
+    <string name="settings_title">Настройки</string>
+    <string name="dark_theme_option">Темная тема</string>
+    <string name="share_icon">Share Icon</string>
+    <string name="share_option">Поделиться приложением</string>
+    <string name="contact_support_option">Написать в поддержку</string>
+    <string name="support_icon">Support Icon</string>
+    <string name="agreement_option">Пользовательское соглашение</string>
+    <string name="sample_message_intent">sample message</string>
+    <string name="student_email">shcherbanev@gmail.com</string>
+    <string name="playlist_maker_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="playermaker_extra_text">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="legal_offer_link">https://yandex.ru/legal/practicum_offer/</string>
+    <string name="search_placeholder_initial">Введите строку для поиска</string>
 </resources>

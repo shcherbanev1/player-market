@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.playermaker"
+    namespace = "com.example.playlistmaker"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.playermaker"
+        applicationId = "com.example.playlistmaker"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
@@ -42,6 +42,8 @@ android {
 }
 
 dependencies {
+    implementation(libs.retrofit)
+    implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
